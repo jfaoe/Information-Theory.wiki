@@ -1,0 +1,13 @@
+Boolean analysis.
+
+Two plant counts. Aster mottled and Aster White
+N = number of plants
+Pop1 is mottled aster
+pop2 is white aster.
+Subset N1 Der x of Subset N2/ Type (2)
+one mottled plant Dx/2 of 10 white plants
+equals 0. ie no variation w/ mottled was significant.
+
+PS: current biologists in Southern U.S. say mottled types of Aster grow off of rock edges and claim they are separate species (known only in Kentucky).
+The Boolean analysis above is a real one this author did in Long Island, N.Y.
+PSS: This current preview wasn't worthy of further statistical analysis.
